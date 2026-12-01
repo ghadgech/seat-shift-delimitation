@@ -89,6 +89,7 @@ td input{width:60px;padding:3px;text-align:right;background:var(--s2);color:var(
 <header id="g_top"><div><h1><span>Seat Shift</span></h1><div class="tag">Lok Sabha today vs. the proposed Delimitation Bill. Pick your district and watch your state's seats grow.</div></div>
 <div class="hero" id="g_hero"><div><small>Present</small><b id="h0">543</b></div><div class="arr">→</div><div><small>Proposed</small><b id="h1" style="color:var(--amber)">824</b></div><div><small>Change</small><b id="h2">+281</b></div></div></header>
 
+<div class="panel" id="g_video" style="margin-bottom:16px"><h2>Watch the walkthrough</h2><p class="cap" style="margin-bottom:10px">A 3½ minute tour of every part of the app. The narration is an AI clone of the author's own voice. Captions are available from the player's CC button.</p><video controls preload="metadata" poster="poster.jpg" playsinline style="width:100%;border-radius:12px;background:#000;display:block"><source src="Seat_Shift_Explainer.mp4" type="video/mp4"><track kind="captions" src="Seat_Shift_Explainer.vtt" srclang="en" label="English">Your browser can't play this video.</video></div>
 <div class="panel" id="g_guide" style="margin-bottom:16px"><div class="gh"><div><h2>Explainer · what each part shows</h2><p class="cap" id="gcap" style="margin:0">Narrated in the author's own voice. Take the full tour, or open the list and play any part.</p></div><button class="btn" id="gall">▶ Play full tour</button></div>
 <div id="gnow" class="gnow"></div><div id="gnote" class="cap" style="display:none;margin-top:8px">Narration audio is not attached to this copy. The notes below explain each part in text.</div>
 <details class="gdet"><summary>Show all parts</summary><div id="gl"></div></details></div>
@@ -340,7 +341,7 @@ au.onended=()=>{if(chain&&gi+1<GUIDE.length)playG(gi+1);else stopG()};
 $('gall').onclick=()=>{if(chain){stopG();return}chain=true;$('gall').textContent='■ Stop';playG(0)};
 document.addEventListener('click',e=>{const b=e.target.closest('.gp');if(b){chain=false;$('gall').textContent='▶ Play full tour';playG(+b.dataset.g)}});
 $('gl').innerHTML=GUIDE.map((g,i)=>'<div class="gi" id="gi'+i+'"><button class="gp" data-g="'+i+'"'+(g.audio?'':' style="display:none"')+'>▶</button><div><b>'+esc(g.title)+'</b><div class="gt">'+esc(g.text)+'</div></div></div>').join('');
-if(!GUIDE.some(g=>g.audio)){$('gall').style.display='none';$('gnote').style.display='none';$('gcap').textContent='A short guide to what each part of the app shows. Open the list below.';$('g_guide').querySelector('.gdet').open=true}
+if(!GUIDE.some(g=>g.audio)){$('gall').style.display='none';$('gnote').style.display='none';const hv=!!document.getElementById('g_video');$('gcap').textContent=hv?'Prefer to read? Open the list below.':'A short guide to what each part of the app shows. Open the list below.';if(!hv)$('g_guide').querySelector('.gdet').open=true}
 chips();
 st.onchange=fillD;di.onchange=show;fillD();table();
 </script></body></html>

@@ -4,6 +4,8 @@ A single-page app. Pick a state and a district to see its 2011 Census population
 
 Open `index.html` in Chrome or Edge. No install or server needed.
 
+A 3½ minute walkthrough video is at the top of the page (file: `Seat_Shift_Explainer.mp4`, captions: `Seat_Shift_Explainer.vtt`). The narration is an AI clone of the author's own voice, made with a tool licensed for non-commercial use, so please do not reuse the audio commercially. Keep the video files in the same folder as `index.html` if you download the project.
+
 - **Seats belong to states, not districts.** The district figure is an estimate: district population divided by state population, times the state's seats. Real constituencies cross district lines.
 - **Population** is the 2011 Census, using the district list as of 2011. Telangana and Ladakh are shown as separate units, as they are today. The district data comes from a public 2011 Census CSV ([nishusharma1608/India-Census-2011-Analysis](https://github.com/nishusharma1608/India-Census-2011-Analysis)); its total matches the census figure of 1,210,854,977.
 - **Present seats** total 543. **Proposed seats** follow reported figures of a 50% rise per state with half rounded up (total 824). These are reported figures and **not confirmed**. If the final bill differs, change them in the "Edit proposed seats" table at the bottom of the page and every chart updates. Your edits are saved in your browser only.
