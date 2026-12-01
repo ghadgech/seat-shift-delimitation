@@ -1,0 +1,346 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Seat Shift – Lok Sabha before and after delimitation</title>
+<style>
+:root{--bg:#0B1020;--s1:#121A30;--s2:#1A2442;--line:#26335A;--tx:#E8ECF8;--mu:#8D99BD;--teal:#2DD4BF;--amber:#FBBF24;--vio:#8B7CF6;--dot:#2B3860;--dotnew:#5B4D22}
+*{box-sizing:border-box}
+body{margin:0;font-family:Inter,"Segoe UI",system-ui,sans-serif;background:radial-gradient(1100px 500px at 15% -10%,#1B2650 0%,transparent 60%),var(--bg);color:var(--tx);min-height:100vh}
+.wrap{max-width:1040px;margin:0 auto;padding:22px 16px 40px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:12px;margin-bottom:16px}
+h1{font-size:30px;margin:0;letter-spacing:-.02em;font-weight:800}
+h1 span{background:linear-gradient(90deg,var(--teal),var(--vio));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{color:var(--mu);font-size:14px;margin-top:4px}
+.hero{display:flex;align-items:center;gap:14px;background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:12px 18px}
+.hero b{font-size:28px;font-weight:800}.hero .arr{color:var(--amber);font-size:22px}.hero small{display:block;color:var(--mu);font-size:11px;text-transform:uppercase;letter-spacing:.06em}
+.pick{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px}
+label{font-size:11px;font-weight:700;color:var(--mu);text-transform:uppercase;letter-spacing:.07em;display:block;margin-bottom:5px}
+select{width:100%;padding:12px 14px;font-size:16px;border:1px solid var(--line);border-radius:12px;background:var(--s1);color:var(--tx);outline:none}
+select:focus{border-color:var(--vio)}
+.panel{background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:16px}
+.facts{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:16px}
+.fact .v{font-size:23px!important}
+.fact{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:14px}
+.fact .k{font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--mu)}
+.fact .v{font-size:27px;font-weight:800;margin-top:4px}.fact .n{font-size:12px;color:var(--mu);margin-top:2px}
+.fact.t .v{color:var(--teal)}.fact.a .v{color:var(--amber)}.fact.v2 .v{color:var(--vio)}
+h2{font-size:16px;margin:0 0 2px}.cap{font-size:12.5px;color:var(--mu);margin:0 0 8px}
+.hemis{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.hemi{text-align:center}.hemi .ttl{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);font-weight:700}
+svg{width:100%;height:auto;display:block}svg circle{transition:fill .35s}
+.legend{display:flex;flex-wrap:wrap;gap:16px;justify-content:center;font-size:12px;color:var(--mu);margin-top:8px}
+.legend i{display:inline-block;width:10px;height:10px;border-radius:50%;margin-right:6px;vertical-align:-1px}
+.share{display:flex;justify-content:center;gap:10px;align-items:center;margin-top:10px;font-size:14px}
+.share b{font-size:19px}
+.two{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:16px}
+.row{display:grid;grid-template-columns:128px 1fr 40px;gap:8px;align-items:center;font-size:12.5px;margin:6px 0}
+.row .nm{color:var(--mu);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.row.sel .nm{color:var(--tx);font-weight:700}
+.bar{height:14px;background:var(--s2);border-radius:7px;overflow:hidden;display:flex}
+.bar .p{background:#4A5A8E}.bar .n{background:var(--amber)}.row.sel .bar .p{background:var(--teal)}
+.row .d{color:var(--amber);font-weight:700;text-align:right}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:16px}
+.step{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:16px}
+.step .no{width:26px;height:26px;border-radius:50%;background:var(--s2);color:var(--vio);font-weight:800;display:grid;place-items:center;font-size:13px;margin-bottom:8px}
+.step h3{font-size:15px;margin:0 0 6px}.step p{font-size:13px;color:var(--mu);margin:0;line-height:1.5}
+.note{font-size:12px;color:var(--mu);margin-top:16px;line-height:1.55;border-top:1px solid var(--line);padding-top:12px}
+details{margin-top:12px;background:var(--s1);border:1px solid var(--line);border-radius:12px;padding:10px 14px}
+summary{cursor:pointer;font-size:13px;font-weight:700}
+table{width:100%;border-collapse:collapse;font-size:12px;margin-top:8px}
+th,td{padding:4px 6px;text-align:right;border-bottom:1px solid var(--line)}th:first-child,td:first-child{text-align:left}
+td input{width:60px;padding:3px;text-align:right;background:var(--s2);color:var(--tx);border:1px solid var(--line);border-radius:6px}
+.tot{font-weight:800}
+.gh{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+.gh .btn{padding:11px 18px}
+.gnow{font-size:13.5px;color:var(--tx);line-height:1.5;margin-top:10px;min-height:0}
+.gnow:empty{display:none}.gnow{background:var(--s2);border-left:3px solid var(--vio);border-radius:10px;padding:9px 12px}
+.gdet{margin-top:10px;background:transparent;border:0;padding:0}
+.gi{display:flex;gap:10px;align-items:flex-start;padding:9px 6px;border-bottom:1px solid var(--line);border-radius:8px}
+.gi.on{background:var(--s2)}.gi b{font-size:13.5px}.gt{font-size:12.5px;color:var(--mu);line-height:1.5;margin-top:2px}
+.gp{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--line);background:var(--s2);color:var(--teal);cursor:pointer}
+.gp:hover{border-color:var(--teal)}
+.spot{outline:2px solid var(--vio);outline-offset:5px;border-radius:18px;transition:outline-color .3s}
+.regs{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:12px}
+.reg{background:var(--s2);border:1px solid var(--line);border-radius:14px;padding:12px;position:relative}
+.reg.me{border-color:var(--vio);box-shadow:0 0 0 1px var(--vio) inset}
+.reg .rn{font-size:13px;font-weight:700;display:flex;align-items:center;gap:7px}.reg .rn i{width:10px;height:10px;border-radius:50%}
+.reg .you{margin-left:auto;font-size:10px;color:var(--vio);letter-spacing:.06em;text-transform:uppercase}
+.reg .rs{font-size:22px;font-weight:800;margin:6px 0 2px}.reg .rs em{font-style:normal;color:var(--amber)}
+.reg .rm{font-size:12px;color:var(--mu);line-height:1.5}
+.stack{display:flex;height:22px;border-radius:11px;overflow:hidden;margin:6px 0}
+.stack div{height:100%}
+.stk{display:grid;grid-template-columns:54px 1fr;gap:8px;align-items:center;font-size:12px;color:var(--mu)}
+.ask{margin-top:16px}
+.askrow{display:flex;gap:8px;margin:8px 0}
+.askrow input{flex:1;padding:12px 14px;font-size:15px;border:1px solid var(--line);border-radius:12px;background:var(--s2);color:var(--tx);outline:none;min-width:0}
+.askrow input:focus{border-color:var(--vio)}
+.btn{padding:0 18px;border:0;border-radius:12px;background:linear-gradient(90deg,var(--teal),var(--vio));color:#0B1020;font-weight:800;font-size:14px;cursor:pointer}
+.btn.ghost{background:var(--s2);color:var(--tx);border:1px solid var(--line);font-weight:600;font-size:12px;padding:0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:7px;margin:6px 0 10px}
+.chip{background:var(--s2);border:1px solid var(--line);color:var(--tx);border-radius:999px;padding:6px 12px;font-size:12.5px;cursor:pointer}
+.chip:hover{border-color:var(--teal);color:var(--teal)}
+.chip.mine{border-style:dashed;border-color:var(--vio)}.chip.mine b{margin-left:8px;color:var(--mu);font-weight:400}
+.gl{font-size:11px;font-weight:700;color:var(--mu);text-transform:uppercase;letter-spacing:.07em;margin-top:10px}
+.tips{font-size:12.5px;color:var(--mu);line-height:1.6;background:var(--s2);border-radius:12px;padding:10px 14px;margin-top:6px}
+.tips code{color:var(--teal);background:none;font-size:12px}
+.ans{background:var(--s2);border:1px solid var(--line);border-left:3px solid var(--teal);border-radius:12px;padding:12px 14px;margin-top:10px}
+.ans .q{font-size:12px;color:var(--mu)}.ans .h{font-size:15.5px;font-weight:700;margin:4px 0}
+.ans table.rk td:nth-child(2),.ans table.rk th:nth-child(2),.ans table.rkd td:nth-child(3),.ans table.rkd th:nth-child(3){text-align:left}
+.ans table{font-size:12.5px}.ans th{color:var(--mu);font-weight:600}
+@media(max-width:820px){.regs{grid-template-columns:1fr 1fr}.facts{grid-template-columns:1fr 1fr}.hemis,.two,.steps{grid-template-columns:1fr}.pick{grid-template-columns:1fr}h1{font-size:24px}}
+</style></head><body><div class="wrap">
+<header id="g_top"><div><h1><span>Seat Shift</span></h1><div class="tag">Lok Sabha today vs. the proposed Delimitation Bill. Pick your district and watch your state's seats grow.</div></div>
+<div class="hero" id="g_hero"><div><small>Present</small><b id="h0">543</b></div><div class="arr">→</div><div><small>Proposed</small><b id="h1" style="color:var(--amber)">824</b></div><div><small>Change</small><b id="h2">+281</b></div></div></header>
+
+<div class="panel" id="g_guide" style="margin-bottom:16px"><div class="gh"><div><h2>Explainer · what each part shows</h2><p class="cap" id="gcap" style="margin:0">Narrated in the author's own voice. Take the full tour, or open the list and play any part.</p></div><button class="btn" id="gall">▶ Play full tour</button></div>
+<div id="gnow" class="gnow"></div><div id="gnote" class="cap" style="display:none;margin-top:8px">Narration audio is not attached to this copy. The notes below explain each part in text.</div>
+<details class="gdet"><summary>Show all parts</summary><div id="gl"></div></details></div>
+<div class="pick" id="g_pick"><div><label for="st">State / UT</label><select id="st"></select></div><div><label for="di">District</label><select id="di"></select></div></div>
+
+<div class="facts" id="g_facts">
+<div class="fact v2"><div class="k">District population · 2011</div><div class="v" id="dp">–</div><div class="n" id="dpn"></div></div>
+<div class="fact"><div class="k">State population · 2011</div><div class="v" id="stp">–</div><div class="n" id="stpn"></div></div>
+<div class="fact t"><div class="k">State seats · today</div><div class="v" id="sc">–</div><div class="n" id="scn"></div></div>
+<div class="fact a"><div class="k">State seats · after bill</div><div class="v" id="sp">–</div><div class="n" id="spn"></div></div>
+<div class="fact"><div class="k">District's estimated seats</div><div class="v" id="ec">–</div><div class="n" id="ecn"></div></div>
+</div>
+
+<div class="panel" id="g_hemi"><h2>The House, seat by seat</h2><p class="cap">Every dot is one MP. Your state's seats are lit up; the amber dots are the seats the bill would add. Hover a dot to see its state.</p>
+<div class="hemis"><div class="hemi"><div class="ttl">Today</div><svg id="h_a" viewBox="0 0 440 236"></svg></div><div class="hemi"><div class="ttl">After the bill</div><svg id="h_b" viewBox="0 0 440 236"></svg></div></div>
+<div class="legend"><span><i style="background:var(--teal)"></i><span id="lg">Your state</span></span><span><i style="background:var(--amber)"></i>New seats in your state</span><span><i style="background:var(--dot)"></i>Other states</span><span><i style="background:var(--dotnew)"></i>New seats elsewhere</span></div>
+<div class="share"><span style="color:var(--mu)">Share of the House:</span><b id="sh0" style="color:var(--teal)">–</b><span style="color:var(--amber)">→</span><b id="sh1" style="color:var(--amber)">–</b></div></div>
+
+<div class="panel" id="g_reg" style="margin-top:16px"><h2>North, East, West, South</h2><p class="cap">The House by region: seats today and after, and the people behind them. Central (UP, MP, Chhattisgarh) and North-East are shown separately so every state has a home.</p>
+<div class="stk"><span>Today</span><div class="stack" id="sk0"></div></div><div class="stk"><span>After</span><div class="stack" id="sk1"></div></div>
+<div class="regs" id="regs"></div></div>
+
+<div class="panel ask" id="g_ask"><h2>Ask the data</h2><p class="cap">Type a question or tap an example. Answers are worked out from the numbers on this page (2011 Census + the seat table), so they change if you edit the seats.</p>
+<div class="askrow"><input id="qin" placeholder="e.g. How many seats will Kerala have after the bill?" autocomplete="off"><button class="btn" id="qgo">Ask</button><button class="btn ghost" id="qsave" title="Save this question as a shortcut">+ Save</button></div>
+<div class="gl">Try these</div><div class="chips" id="qchips"></div>
+<div class="gl" id="mineh" style="display:none">My questions</div><div class="chips" id="qmine"></div>
+<div class="tips"><b>How to frame a question:</b> name <b>where</b> (a state, district or region) + <b>what</b> you want + optionally <b>how</b>.<br>
+<b>Where:</b> <code>Kerala</code> · <code>Pune</code> · <code>South</code> · <code>compare Bihar and Gujarat</code><br>
+<b>What:</b> <code>population</code> · <code>seats</code> · <code>seats gained</code> · <code>share of the House</code> · <code>people per seat</code><br>
+<b>How:</b> <code>top 5</code> · <code>fewest</code> · <code>largest district in …</code> · <code>which region …</code></div>
+<div id="qout"></div></div>
+
+<div class="two">
+<div class="panel" id="g_gain"><h2>Biggest gainers</h2><p class="cap">Seats today (blue) and seats added (amber), top 10 states plus yours.</p><div id="bars"></div></div>
+<div class="panel"><h2>People behind each seat</h2><p class="cap">2011 population per Lok Sabha seat in your state.</p><div id="pps"></div>
+<p class="cap" style="margin-top:12px" id="ppsn"></p></div>
+</div>
+
+<div class="steps">
+<div class="step"><div class="no">1</div><h3>What is delimitation?</h3><p>Redrawing constituency boundaries, and deciding how many seats each state gets, so that each MP represents a similar number of people.</p></div>
+<div class="step"><div class="no">2</div><h3>Why the debate?</h3><p>Seat numbers were frozen using older census counts. States whose population grew slowly worry about losing weight; fast-growing states expect more.</p></div>
+<div class="step"><div class="no">3</div><h3>What does this app show?</h3><p>Reported figures: every state's seats rise by about 50% (a half rounds up). Because all grow together, a state's share of the House barely moves.</p></div>
+</div>
+
+<details id="g_edit"><summary>Edit proposed seats (state-wise table)</summary><div id="tb"></div></details>
+<div class="note"><b>Read with care.</b> Seats belong to states and UTs, not districts, and constituencies cut across districts. The district figure is an estimate: district population ÷ state population × state seats. Population is the 2011 Census (districts as of 2011; Telangana and Ladakh shown separately). Proposed seats are reported figures, <b>unconfirmed</b>; change them in the table above and everything redraws.</div>
+</div>
+<script>
+const S=[{"name": "Andaman & Nicobar Islands", "cur": 1, "prop": 2, "districts": [["Nicobars", 36842], ["North & Middle Andaman", 105597], ["South Andaman", 238142]]}, {"name": "Andhra Pradesh", "cur": 25, "prop": 38, "districts": [["Anantapur", 4081148], ["Chittoor", 4174064], ["East Godavari", 5154296], ["Guntur", 4887813], ["Krishna", 4517398], ["Kurnool", 4053463], ["Prakasam", 3397448], ["Sri Potti Sriramulu Nellore", 2963557], ["Srikakulam", 2703114], ["Visakhapatnam", 4290589], ["Vizianagaram", 2344474], ["West Godavari", 3936966], ["Y.S.R.", 2882469]]}, {"name": "Arunachal Pradesh", "cur": 2, "prop": 3, "districts": [["Anjaw", 21167], ["Changlang", 148226], ["Dibang Valley", 8004], ["East Kameng", 78690], ["East Siang", 99214], ["Kurung Kumey", 92076], ["Lohit", 145726], ["Lower Dibang Valley", 54080], ["Lower Subansiri", 83030], ["Papum Pare", 176573], ["Tawang", 49977], ["Tirap", 111975], ["Upper Siang", 35320], ["Upper Subansiri", 83448], ["West Kameng", 83947], ["West Siang", 112274]]}, {"name": "Assam", "cur": 14, "prop": 21, "districts": [["Baksa", 950075], ["Barpeta", 1693622], ["Bongaigaon", 738804], ["Cachar", 1736617], ["Chirang", 482162], ["Darrang", 928500], ["Dhemaji", 686133], ["Dhubri", 1949258], ["Dibrugarh", 1326335], ["Dima Hasao", 214102], ["Goalpara", 1008183], ["Golaghat", 1066888], ["Hailakandi", 659296], ["Jorhat", 1092256], ["Kamrup", 1517542], ["Kamrup Metropolitan", 1253938], ["Karbi Anglong", 956313], ["Karimganj", 1228686], ["Kokrajhar", 887142], ["Lakhimpur", 1042137], ["Morigaon", 957423], ["Nagaon", 2823768], ["Nalbari", 771639], ["Sivasagar", 1151050], ["Sonitpur", 1924110], ["Tinsukia", 1327929], ["Udalguri", 831668]]}, {"name": "Bihar", "cur": 40, "prop": 60, "districts": [["Araria", 2811569], ["Arwal", 700843], ["Aurangabad", 2540073], ["Banka", 2034763], ["Begusarai", 2970541], ["Bhagalpur", 3037766], ["Bhojpur", 2728407], ["Buxar", 1706352], ["Darbhanga", 3937385], ["Gaya", 4391418], ["Gopalganj", 2562012], ["Jamui", 1760405], ["Jehanabad", 1125313], ["Kaimur (Bhabua)", 1626384], ["Katihar", 3071029], ["Khagaria", 1666886], ["Kishanganj", 1690400], ["Lakhisarai", 1000912], ["Madhepura", 2001762], ["Madhubani", 4487379], ["Munger", 1367765], ["Muzaffarpur", 4801062], ["Nalanda", 2877653], ["Nawada", 2219146], ["Pashchim Champaran", 3935042], ["Patna", 5838465], ["Purba Champaran", 5099371], ["Purnia", 3264619], ["Rohtas", 2959918], ["Saharsa", 1900661], ["Samastipur", 4261566], ["Saran", 3951862], ["Sheikhpura", 636342], ["Sheohar", 656246], ["Sitamarhi", 3423574], ["Siwan", 3330464], ["Supaul", 2229076], ["Vaishali", 3495021]]}, {"name": "Chandigarh", "cur": 1, "prop": 2, "districts": [["Chandigarh", 1055450]]}, {"name": "Chhattisgarh", "cur": 11, "prop": 17, "districts": [["Bastar", 1413199], ["Bijapur", 255230], ["Bilaspur", 2663629], ["Dakshin Bastar Dantewada", 533638], ["Dhamtari", 799781], ["Durg", 3343872], ["Janjgir - Champa", 1619707], ["Jashpur", 851669], ["Kabeerdham", 822526], ["Korba", 1206640], ["Koriya", 658917], ["Mahasamund", 1032754], ["Narayanpur", 139820], ["Raigarh", 1493984], ["Raipur", 4063872], ["Rajnandgaon", 1537133], ["Surguja", 2359886], ["Uttar Bastar Kanker", 748941]]}, {"name": "Dadra & Nagar Haveli and Daman & Diu", "cur": 2, "prop": 3, "districts": [["Dadra & Nagar Haveli", 343709], ["Daman", 191173], ["Diu", 52074]]}, {"name": "Delhi", "cur": 7, "prop": 11, "districts": [["Central", 582320], ["East", 1709346], ["New Delhi", 142004], ["North", 887978], ["North East", 2241624], ["North West", 3656539], ["South", 2731929], ["South West", 2292958], ["West", 2543243]]}, {"name": "Goa", "cur": 2, "prop": 3, "districts": [["North Goa", 818008], ["South Goa", 640537]]}, {"name": "Gujarat", "cur": 26, "prop": 39, "districts": [["Ahmadabad", 7214225], ["Amreli", 1514190], ["Anand", 2092745], ["Banas Kantha", 3120506], ["Bharuch", 1551019], ["Bhavnagar", 2880365], ["Dohad", 2127086], ["Gandhinagar", 1391753], ["Jamnagar", 2160119], ["Junagadh", 2743082], ["Kachchh", 2092371], ["Kheda", 2299885], ["Mahesana", 2035064], ["Narmada", 590297], ["Navsari", 1329672], ["Panch Mahals", 2390776], ["Patan", 1343734], ["Porbandar", 585449], ["Rajkot", 3804558], ["Sabar Kantha", 2428589], ["Surat", 6081322], ["Surendranagar", 1756268], ["Tapi", 807022], ["The Dangs", 228291], ["Vadodara", 4165626], ["Valsad", 1705678]]}, {"name": "Haryana", "cur": 10, "prop": 15, "districts": [["Ambala", 1128350], ["Bhiwani", 1634445], ["Faridabad", 1809733], ["Fatehabad", 942011], ["Gurgaon", 1514432], ["Hisar", 1743931], ["Jhajjar", 958405], ["Jind", 1334152], ["Kaithal", 1074304], ["Karnal", 1505324], ["Kurukshetra", 964655], ["Mahendragarh", 922088], ["Mewat", 1089263], ["Palwal", 1042708], ["Panchkula", 561293], ["Panipat", 1205437], ["Rewari", 900332], ["Rohtak", 1061204], ["Sirsa", 1295189], ["Sonipat", 1450001], ["Yamunanagar", 1214205]]}, {"name": "Himachal Pradesh", "cur": 4, "prop": 6, "districts": [["Bilaspur", 381956], ["Chamba", 519080], ["Hamirpur", 454768], ["Kangra", 1510075], ["Kinnaur", 84121], ["Kullu", 437903], ["Lahul & Spiti", 31564], ["Mandi", 999777], ["Shimla", 814010], ["Sirmaur", 529855], ["Solan", 580320], ["Una", 521173]]}, {"name": "Jammu & Kashmir", "cur": 5, "prop": 8, "districts": [["Anantnag", 1078692], ["Badgam", 753745], ["Bandipore", 392232], ["Baramula", 1008039], ["Doda", 409936], ["Ganderbal", 297446], ["Jammu", 1529958], ["Kathua", 616435], ["Kishtwar", 230696], ["Kulgam", 424483], ["Kupwara", 870354], ["Pulwama", 560440], ["Punch", 476835], ["Rajouri", 642415], ["Ramban", 283713], ["Reasi", 314667], ["Samba", 318898], ["Shupiyan", 266215], ["Srinagar", 1236829], ["Udhampur", 554985]]}, {"name": "Jharkhand", "cur": 14, "prop": 21, "districts": [["Bokaro", 2062330], ["Chatra", 1042886], ["Deoghar", 1492073], ["Dhanbad", 2684487], ["Dumka", 1321442], ["Garhwa", 1322784], ["Giridih", 2445474], ["Godda", 1313551], ["Gumla", 1025213], ["Hazaribagh", 1734495], ["Jamtara", 791042], ["Khunti", 531885], ["Kodarma", 716259], ["Latehar", 726978], ["Lohardaga", 461790], ["Pakur", 900422], ["Palamu", 1939869], ["Pashchimi Singhbhum", 1502338], ["Purbi Singhbhum", 2293919], ["Ramgarh", 949443], ["Ranchi", 2914253], ["Sahibganj", 1150567], ["Saraikela-Kharsawan", 1065056], ["Simdega", 599578]]}, {"name": "Karnataka", "cur": 28, "prop": 42, "districts": [["Bagalkot", 1889752], ["Bangalore", 9621551], ["Bangalore Rural", 990923], ["Belgaum", 4779661], ["Bellary", 2452595], ["Bidar", 1703300], ["Bijapur", 2177331], ["Chamarajanagar", 1020791], ["Chikkaballapura", 1255104], ["Chikmagalur", 1137961], ["Chitradurga", 1659456], ["Dakshina Kannada", 2089649], ["Davanagere", 1945497], ["Dharwad", 1847023], ["Gadag", 1064570], ["Gulbarga", 2566326], ["Hassan", 1776421], ["Haveri", 1597668], ["Kodagu", 554519], ["Kolar", 1536401], ["Koppal", 1389920], ["Mandya", 1805769], ["Mysore", 3001127], ["Raichur", 1928812], ["Ramanagara", 1082636], ["Shimoga", 1752753], ["Tumkur", 2678980], ["Udupi", 1177361], ["Uttara Kannada", 1437169], ["Yadgir", 1174271]]}, {"name": "Kerala", "cur": 20, "prop": 30, "districts": [["Alappuzha", 2127789], ["Ernakulam", 3282388], ["Idukki", 1108974], ["Kannur", 2523003], ["Kasaragod", 1307375], ["Kollam", 2635375], ["Kottayam", 1974551], ["Kozhikode", 3086293], ["Malappuram", 4112920], ["Palakkad", 2809934], ["Pathanamthitta", 1197412], ["Thiruvananthapuram", 3301427], ["Thrissur", 3121200], ["Wayanad", 817420]]}, {"name": "Ladakh", "cur": 1, "prop": 2, "districts": [["Kargil", 140802], ["Leh", 133487]]}, {"name": "Lakshadweep", "cur": 1, "prop": 2, "districts": [["Lakshadweep", 64473]]}, {"name": "Madhya Pradesh", "cur": 29, "prop": 44, "districts": [["Alirajpur", 728999], ["Anuppur", 749237], ["Ashoknagar", 845071], ["Balaghat", 1701698], ["Barwani", 1385881], ["Betul", 1575362], ["Bhind", 1703005], ["Bhopal", 2371061], ["Burhanpur", 757847], ["Chhatarpur", 1762375], ["Chhindwara", 2090922], ["Damoh", 1264219], ["Datia", 786754], ["Dewas", 1563715], ["Dhar", 2185793], ["Dindori", 704524], ["Guna", 1241519], ["Gwalior", 2032036], ["Harda", 570465], ["Hoshangabad", 1241350], ["Indore", 3276697], ["Jabalpur", 2463289], ["Jhabua", 1025048], ["Katni", 1292042], ["Khandwa (East Nimar)", 1310061], ["Khargone (West Nimar)", 1873046], ["Mandla", 1054905], ["Mandsaur", 1340411], ["Morena", 1965970], ["Narsimhapur", 1091854], ["Neemuch", 826067], ["Panna", 1016520], ["Raisen", 1331597], ["Rajgarh", 1545814], ["Ratlam", 1455069], ["Rewa", 2365106], ["Sagar", 2378458], ["Satna", 2228935], ["Sehore", 1311332], ["Seoni", 1379131], ["Shahdol", 1066063], ["Shajapur", 1512681], ["Sheopur", 687861], ["Shivpuri", 1726050], ["Sidhi", 1127033], ["Singrauli", 1178273], ["Tikamgarh", 1445166], ["Ujjain", 1986864], ["Umaria", 644758], ["Vidisha", 1458875]]}, {"name": "Maharashtra", "cur": 48, "prop": 72, "districts": [["Ahmadnagar", 4543159], ["Akola", 1813906], ["Amravati", 2888445], ["Aurangabad", 3701282], ["Bhandara", 1200334], ["Bid", 2585049], ["Buldana", 2586258], ["Chandrapur", 2204307], ["Dhule", 2050862], ["Gadchiroli", 1072942], ["Gondiya", 1322507], ["Hingoli", 1177345], ["Jalgaon", 4229917], ["Jalna", 1959046], ["Kolhapur", 3876001], ["Latur", 2454196], ["Mumbai", 3085411], ["Mumbai Suburban", 9356962], ["Nagpur", 4653570], ["Nanded", 3361292], ["Nandurbar", 1648295], ["Nashik", 6107187], ["Osmanabad", 1657576], ["Parbhani", 1836086], ["Pune", 9429408], ["Raigarh", 2634200], ["Ratnagiri", 1615069], ["Sangli", 2822143], ["Satara", 3003741], ["Sindhudurg", 849651], ["Solapur", 4317756], ["Thane", 11060148], ["Wardha", 1300774], ["Washim", 1197160], ["Yavatmal", 2772348]]}, {"name": "Manipur", "cur": 2, "prop": 3, "districts": [["Bishnupur", 237399], ["Chandel", 144182], ["Churachandpur", 274143], ["Imphal East", 456113], ["Imphal West", 517992], ["Senapati", 479148], ["Tamenglong", 140651], ["Thoubal", 422168], ["Ukhrul", 183998]]}, {"name": "Meghalaya", "cur": 2, "prop": 3, "districts": [["East Garo Hills", 317917], ["East Khasi Hills", 825922], ["Jaintia Hills", 395124], ["Ribhoi", 258840], ["South Garo Hills", 142334], ["West Garo Hills", 643291], ["West Khasi Hills", 383461]]}, {"name": "Mizoram", "cur": 1, "prop": 2, "districts": [["Aizawl", 400309], ["Champhai", 125745], ["Kolasib", 83955], ["Lawngtlai", 117894], ["Lunglei", 161428], ["Mamit", 86364], ["Saiha", 56574], ["Serchhip", 64937]]}, {"name": "Nagaland", "cur": 1, "prop": 2, "districts": [["Dimapur", 378811], ["Kiphire", 74004], ["Kohima", 267988], ["Longleng", 50484], ["Mokokchung", 194622], ["Mon", 250260], ["Peren", 95219], ["Phek", 163418], ["Tuensang", 196596], ["Wokha", 166343], ["Zunheboto", 140757]]}, {"name": "Odisha", "cur": 21, "prop": 32, "districts": [["Anugul", 1273821], ["Balangir", 1648997], ["Baleshwar", 2320529], ["Bargarh", 1481255], ["Baudh", 441162], ["Bhadrak", 1506337], ["Cuttack", 2624470], ["Debagarh", 312520], ["Dhenkanal", 1192811], ["Gajapati", 577817], ["Ganjam", 3529031], ["Jagatsinghapur", 1136971], ["Jajapur", 1827192], ["Jharsuguda", 579505], ["Kalahandi", 1576869], ["Kandhamal", 733110], ["Kendrapara", 1440361], ["Kendujhar", 1801733], ["Khordha", 2251673], ["Koraput", 1379647], ["Malkangiri", 613192], ["Mayurbhanj", 2519738], ["Nabarangapur", 1220946], ["Nayagarh", 962789], ["Nuapada", 610382], ["Puri", 1698730], ["Rayagada", 967911], ["Sambalpur", 1041099], ["Subarnapur", 610183], ["Sundargarh", 2093437]]}, {"name": "Puducherry", "cur": 1, "prop": 2, "districts": [["Karaikal", 200222], ["Mahe", 41816], ["PONDICHERRY", 950289], ["Yanam", 55626]]}, {"name": "Punjab", "cur": 13, "prop": 20, "districts": [["Amritsar", 2490656], ["Barnala", 595527], ["Bathinda", 1388525], ["Faridkot", 617508], ["Fatehgarh Sahib", 600163], ["Firozpur", 2029074], ["Gurdaspur", 2298323], ["Hoshiarpur", 1586625], ["Jalandhar", 2193590], ["Kapurthala", 815168], ["Ludhiana", 3498739], ["Mansa", 769751], ["Moga", 995746], ["Muktsar", 901896], ["Patiala", 1895686], ["Rupnagar", 684627], ["Sahibzada Ajit Singh Nagar", 994628], ["Sangrur", 1655169], ["Shahid Bhagat Singh Nagar", 612310], ["Tarn Taran", 1119627]]}, {"name": "Rajasthan", "cur": 25, "prop": 38, "districts": [["Ajmer", 2583052], ["Alwar", 3674179], ["Banswara", 1797485], ["Baran", 1222755], ["Barmer", 2603751], ["Bharatpur", 2548462], ["Bhilwara", 2408523], ["Bikaner", 2363937], ["Bundi", 1110906], ["Chittaurgarh", 1544338], ["Churu", 2039547], ["Dausa", 1634409], ["Dhaulpur", 1206516], ["Dungarpur", 1388552], ["Ganganagar", 1969168], ["Hanumangarh", 1774692], ["Jaipur", 6626178], ["Jaisalmer", 669919], ["Jalor", 1828730], ["Jhalawar", 1411129], ["Jhunjhunun", 2137045], ["Jodhpur", 3687165], ["Karauli", 1458248], ["Kota", 1951014], ["Nagaur", 3307743], ["Pali", 2037573], ["Pratapgarh", 867848], ["Rajsamand", 1156597], ["Sawai Madhopur", 1335551], ["Sikar", 2677333], ["Sirohi", 1036346], ["Tonk", 1421326], ["Udaipur", 3068420]]}, {"name": "Sikkim", "cur": 1, "prop": 2, "districts": [["East District", 283583], ["North District", 43709], ["South District", 146850], ["West District", 136435]]}, {"name": "Tamil Nadu", "cur": 39, "prop": 59, "districts": [["Ariyalur", 754894], ["Chennai", 4646732], ["Coimbatore", 3458045], ["Cuddalore", 2605914], ["Dharmapuri", 1506843], ["Dindigul", 2159775], ["Erode", 2251744], ["Kancheepuram", 3998252], ["Kanniyakumari", 1870374], ["Karur", 1064493], ["Krishnagiri", 1879809], ["Madurai", 3038252], ["Nagapattinam", 1616450], ["Namakkal", 1726601], ["Perambalur", 565223], ["Pudukkottai", 1618345], ["Ramanathapuram", 1353445], ["Salem", 3482056], ["Sivaganga", 1339101], ["Thanjavur", 2405890], ["The Nilgiris", 735394], ["Theni", 1245899], ["Thiruvallur", 3728104], ["Thiruvarur", 1264277], ["Thoothukkudi", 1750176], ["Tiruchirappalli", 2722290], ["Tirunelveli", 3077233], ["Tiruppur", 2479052], ["Tiruvannamalai", 2464875], ["Vellore", 3936331], ["Viluppuram", 3458873], ["Virudhunagar", 1942288]]}, {"name": "Telangana", "cur": 17, "prop": 26, "districts": [["Adilabad", 2741239], ["Hyderabad", 3943323], ["Karimnagar", 3776269], ["Khammam", 2797370], ["Mahbubnagar", 4053028], ["Medak", 3033288], ["Nalgonda", 3488809], ["Nizamabad", 2551335], ["Rangareddy", 5296741], ["Warangal", 3512576]]}, {"name": "Tripura", "cur": 2, "prop": 3, "districts": [["Dhalai", 378230], ["North Tripura", 693947], ["South Tripura", 876001], ["West Tripura", 1725739]]}, {"name": "Uttar Pradesh", "cur": 80, "prop": 120, "districts": [["Agra", 4418797], ["Aligarh", 3673889], ["Allahabad", 5954391], ["Ambedkar Nagar", 2397888], ["Auraiya", 1379545], ["Azamgarh", 4613913], ["Baghpat", 1303048], ["Bahraich", 3487731], ["Ballia", 3239774], ["Balrampur", 2148665], ["Banda", 1799410], ["Bara Banki", 3260699], ["Bareilly", 4448359], ["Basti", 2464464], ["Bijnor", 3682713], ["Budaun", 3681896], ["Bulandshahr", 3499171], ["Chandauli", 1952756], ["Chitrakoot", 991730], ["Deoria", 3100946], ["Etah", 1774480], ["Etawah", 1581810], ["Faizabad", 2470996], ["Farrukhabad", 1885204], ["Fatehpur", 2632733], ["Firozabad", 2498156], ["Gautam Buddha Nagar", 1648115], ["Ghaziabad", 4681645], ["Ghazipur", 3620268], ["Gonda", 3433919], ["Gorakhpur", 4440895], ["Hamirpur", 1104285], ["Hardoi", 4092845], ["Jalaun", 1689974], ["Jaunpur", 4494204], ["Jhansi", 1998603], ["Jyotiba Phule Nagar", 1840221], ["Kannauj", 1656616], ["Kanpur Dehat", 1796184], ["Kanpur Nagar", 4581268], ["Kanshiram Nagar", 1436719], ["Kaushambi", 1599596], ["Kheri", 4021243], ["Kushinagar", 3564544], ["Lalitpur", 1221592], ["Lucknow", 4589838], ["Mahamaya Nagar", 1564708], ["Mahoba", 875958], ["Mahrajganj", 2684703], ["Mainpuri", 1868529], ["Mathura", 2547184], ["Mau", 2205968], ["Meerut", 3443689], ["Mirzapur", 2496970], ["Moradabad", 4772006], ["Muzaffarnagar", 4143512], ["Pilibhit", 2031007], ["Pratapgarh", 3209141], ["Rae Bareli", 3405559], ["Rampur", 2335819], ["Saharanpur", 3466382], ["Sant Kabir Nagar", 1715183], ["Sant Ravidas Nagar (Bhadohi)", 1578213], ["Shahjahanpur", 3006538], ["Shrawasti", 1117361], ["Siddharthnagar", 2559297], ["Sitapur", 4483992], ["Sonbhadra", 1862559], ["Sultanpur", 3797117], ["Unnao", 3108367], ["Varanasi", 3676841]]}, {"name": "Uttarakhand", "cur": 5, "prop": 8, "districts": [["Almora", 622506], ["Bageshwar", 259898], ["Chamoli", 391605], ["Champawat", 259648], ["Dehradun", 1696694], ["Garhwal", 687271], ["Hardwar", 1890422], ["Nainital", 954605], ["Pithoragarh", 483439], ["Rudraprayag", 242285], ["Tehri Garhwal", 618931], ["Udham Singh Nagar", 1648902], ["Uttarkashi", 330086]]}, {"name": "West Bengal", "cur": 42, "prop": 63, "districts": [["Bankura", 3596674], ["Barddhaman", 7717563], ["Birbhum", 3502404], ["Dakshin Dinajpur", 1676276], ["Darjiling", 1846823], ["Haora", 4850029], ["Hugli", 5519145], ["Jalpaiguri", 3872846], ["Koch Bihar", 2819086], ["Kolkata", 4496694], ["Maldah", 3988845], ["Murshidabad", 7103807], ["Nadia", 5167600], ["North Twenty Four Parganas", 10009781], ["Paschim Medinipur", 5913457], ["Purba Medinipur", 5095875], ["Puruliya", 2930115], ["South Twenty Four Parganas", 8161961], ["Uttar Dinajpur", 3007134]]}];
+const ORDER=['Jammu & Kashmir','Ladakh','Himachal Pradesh','Punjab','Chandigarh','Haryana','Delhi','Uttarakhand','Rajasthan','Uttar Pradesh','Madhya Pradesh','Chhattisgarh','Gujarat','Maharashtra','Goa','Dadra & Nagar Haveli and Daman & Diu','Bihar','Jharkhand','West Bengal','Odisha','Sikkim','Assam','Arunachal Pradesh','Nagaland','Manipur','Mizoram','Tripura','Meghalaya','Andhra Pradesh','Telangana','Karnataka','Kerala','Tamil Nadu','Puducherry','Lakshadweep','Andaman & Nicobar Islands'];
+const f=n=>n.toLocaleString('en-IN'),$=id=>document.getElementById(id);
+const saved=JSON.parse(localStorage.getItem('propSeats2')||'{}');
+S.forEach(s=>{s.pop=s.districts.reduce((a,d)=>a+d[1],0);if(saved[s.name]!=null)s.prop=saved[s.name]});
+const byName={};S.forEach(s=>byName[s.name]=s);
+const ORD=ORDER.filter(n=>byName[n]).concat(S.map(s=>s.name).filter(n=>!ORDER.includes(n)));
+const st=$('st'),di=$('di');
+st.innerHTML=S.map((s,i)=>'<option value="'+i+'">'+s.name+'</option>').join('');
+st.value=S.findIndex(s=>s.name==='Maharashtra');
+
+function slots(N){ // seat positions on a semicircle, sorted left->right
+  const R=200,r0=78;let best=null;
+  for(let k=4;k<=22;k++){const rs=[];for(let i=0;i<k;i++)rs.push(r0+(R-r0)*i/(k-1));
+    const tot=rs.reduce((a,b)=>a+b,0);const a=Math.PI*tot/N,sp=(R-r0)/(k-1);const sc=Math.abs(a-sp);
+    if(!best||sc<best.sc)best={k,rs,sc,a,sp}}
+  const {k,rs}=best,tot=rs.reduce((a,b)=>a+b,0);let cnt=rs.map(r=>Math.round(N*r/tot));
+  cnt[k-1]+=N-cnt.reduce((a,b)=>a+b,0);
+  const pts=[];rs.forEach((r,i)=>{const n=cnt[i];for(let j=0;j<n;j++){const th=Math.PI-(n>1?j*Math.PI/(n-1):Math.PI/2);pts.push({th,r})}});
+  pts.sort((a,b)=>b.th-a.th||a.r-b.r);
+  return {pts,rad:0.42*Math.min(best.a,best.sp)};
+}
+function drawHemi(id,after,sel){
+  const N=S.reduce((a,s)=>a+(after?s.prop:s.cur),0),{pts,rad}=slots(N);let i=0,out='';
+  ORD.forEach(n=>{const s=byName[n],c=after?s.prop:s.cur;
+    for(let j=0;j<c;j++){const p=pts[i++];if(!p)break;const x=220+p.r*Math.cos(p.th),y=214-p.r*Math.sin(p.th);
+      const isNew=after&&j>=s.cur,me=s===sel;
+      const col=me?(isNew?'#FBBF24':'#2DD4BF'):(isNew?'#5B4D22':'#2B3860');
+      out+='<circle cx="'+x.toFixed(1)+'" cy="'+y.toFixed(1)+'" r="'+rad.toFixed(2)+'" fill="'+col+'"><title>'+n+(isNew?' · new seat':'')+'</title></circle>'}});
+  out+='<text x="220" y="196" text-anchor="middle" font-size="44" font-weight="800" fill="#E8ECF8">'+N+'</text><text x="220" y="218" text-anchor="middle" font-size="12" fill="#8D99BD" letter-spacing="1.5">SEATS</text>';
+  $(id).innerHTML=out;
+}
+function fillD(){di.innerHTML=S[st.value].districts.map((d,i)=>'<option value="'+i+'">'+d[0]+'</option>').join('');show()}
+function show(){const s=S[st.value],d=s.districts[di.value]||s.districts[0],sh=d[1]/s.pop;
+  const T0=S.reduce((a,x)=>a+x.cur,0),T1=S.reduce((a,x)=>a+x.prop,0);
+  $('h0').textContent=T0;$('h1').textContent=T1;$('h2').textContent='+'+(T1-T0)+' ('+((T1-T0)/T0*100).toFixed(0)+'%)';
+  $('dp').textContent=f(d[1]);$('dpn').textContent=(sh*100).toFixed(1)+'% of '+s.name;
+  const TP=S.reduce((a,x)=>a+x.pop,0);
+  $('stp').textContent=fmtPop(s.pop);$('stpn').textContent=f(s.pop)+' · '+(s.pop/TP*100).toFixed(1)+'% of India';
+  $('sc').textContent=s.cur;$('scn').textContent='of '+T0+' · '+REGION[s.name]+' region';
+  drawRegions(s);
+  $('sp').textContent=s.prop;$('spn').textContent=s.prop>s.cur?'+'+(s.prop-s.cur)+' new seats':'no change';
+  $('ec').textContent=(sh*s.cur).toFixed(2)+' → '+(sh*s.prop).toFixed(2);$('ecn').textContent='estimate: now → after';
+  $('lg').textContent=s.name;
+  $('sh0').textContent=(s.cur/T0*100).toFixed(1)+'%';$('sh1').textContent=(s.prop/T1*100).toFixed(1)+'%';
+  drawHemi('h_a',false,s);drawHemi('h_b',true,s);
+  const list=S.slice().sort((a,b)=>(b.prop-b.cur)-(a.prop-a.cur)||b.prop-a.prop).slice(0,10);if(!list.includes(s))list.push(s);
+  const mx=Math.max(...list.map(x=>x.prop),1);
+  $('bars').innerHTML=list.map(x=>'<div class="row'+(x===s?' sel':'')+'"><div class="nm">'+x.name+'</div><div class="bar"><div class="p" style="width:'+x.cur/mx*100+'%"></div><div class="n" style="width:'+Math.max(x.prop-x.cur,0)/mx*100+'%"></div></div><div class="d">+'+Math.max(x.prop-x.cur,0)+'</div></div>').join('');
+  const a=s.pop/s.cur,b=s.pop/s.prop,m=Math.max(a,b);
+  $('pps').innerHTML=[['Today',a,'var(--teal)'],['After',b,'var(--amber)']].map(r=>'<div class="row" style="grid-template-columns:56px 1fr 84px"><div class="nm">'+r[0]+'</div><div class="bar"><div style="width:'+r[1]/m*100+'%;background:'+r[2]+'"></div></div><div class="d" style="color:var(--tx)">'+f(Math.round(r[1]))+'</div></div>').join('');
+  $('ppsn').textContent=s.prop>s.cur?'Each MP would represent about '+Math.round((1-b/a)*100)+'% fewer people than today.':'Representation per MP would stay the same.';
+}
+function table(){const tc=S.reduce((a,s)=>a+s.cur,0),tp=S.reduce((a,s)=>a+s.prop,0);
+  $('tb').innerHTML='<table><tr><th>State/UT</th><th>Now</th><th>After</th></tr>'+S.map((s,i)=>'<tr><td>'+s.name+'</td><td>'+s.cur+'</td><td><input type="number" min="0" value="'+s.prop+'" data-i="'+i+'"></td></tr>').join('')+'<tr class="tot"><td>Total</td><td>'+tc+'</td><td>'+tp+'</td></tr></table>';
+  document.querySelectorAll('#tb input').forEach(e=>e.onchange=()=>{const s=S[e.dataset.i];s.prop=Math.max(0,+e.value||0);saved[s.name]=s.prop;localStorage.setItem('propSeats2',JSON.stringify(saved));table();show()})}
+/* ---------- regions ---------- */
+const REGIONS=['North','Central','West','East','North-East','South'];
+const RCOL={'North':'#60A5FA','Central':'#C084FC','West':'#F472B6','East':'#A3E635','North-East':'#22D3EE','South':'#FB7185'};
+const REGION={};
+const RGROUPS={'North':['Jammu & Kashmir','Ladakh','Himachal Pradesh','Punjab','Chandigarh','Haryana','Delhi','Uttarakhand','Rajasthan'],'Central':['Uttar Pradesh','Madhya Pradesh','Chhattisgarh'],'West':['Gujarat','Maharashtra','Goa','Dadra & Nagar Haveli and Daman & Diu'],'East':['Bihar','Jharkhand','West Bengal','Odisha'],'North-East':['Sikkim','Assam','Arunachal Pradesh','Nagaland','Manipur','Mizoram','Tripura','Meghalaya'],'South':['Andhra Pradesh','Telangana','Karnataka','Kerala','Tamil Nadu','Puducherry','Lakshadweep','Andaman & Nicobar Islands']};
+Object.entries(RGROUPS).forEach(([r,l])=>l.forEach(n=>REGION[n]=r));
+const sum=(a,k)=>a.reduce((x,y)=>x+y[k],0);
+function regAgg(){return REGIONS.map(r=>{const ss=S.filter(s=>REGION[s.name]===r);return{name:r,n:ss.length,cur:sum(ss,'cur'),prop:sum(ss,'prop'),pop:sum(ss,'pop'),isRegion:true}})}
+function fmtPop(n){return n>=1e7?(n/1e7).toFixed(2)+' crore':n>=1e5?(n/1e5).toFixed(2)+' lakh':f(n)}
+function drawRegions(sel){
+  const R=regAgg(),T0=sum(R,'cur'),T1=sum(R,'prop'),TP=sum(R,'pop'),me=REGION[sel.name];
+  $('sk0').style.width=(T0/T1*100)+'%';$('sk0').innerHTML=R.map(r=>'<div title="'+r.name+': '+r.cur+'" style="width:'+(r.cur/T0*100)+'%;background:'+RCOL[r.name]+'"></div>').join('');
+  $('sk1').innerHTML=R.map(r=>'<div title="'+r.name+': '+r.prop+'" style="width:'+(r.prop/T1*100)+'%;background:'+RCOL[r.name]+'"></div>').join('');
+  $('regs').innerHTML=R.map(r=>'<div class="reg'+(r.name===me?' me':'')+'"><div class="rn"><i style="background:'+RCOL[r.name]+'"></i>'+r.name+(r.name===me?'<span class="you">your region</span>':'')+'</div>'
+   +'<div class="rs">'+r.cur+' → <em>'+r.prop+'</em></div>'
+   +'<div class="rm">'+fmtPop(r.pop)+' people · '+(r.pop/TP*100).toFixed(1)+'% of India<br>House share '+(r.cur/T0*100).toFixed(1)+'% → '+(r.prop/T1*100).toFixed(1)+'%<br>'+f(Math.round(r.pop/r.cur))+' → '+f(Math.round(r.pop/r.prop))+' people per seat · '+r.n+' states/UTs</div></div>').join('');
+}
+
+/* ---------- ask the data ---------- */
+const norm=t=>' '+t.toLowerCase().replace(/&/g,' and ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim()+' ';
+const GENERIC=['central','east','west','north','south','north east','north west','south west','south east'];
+const SALIAS={'kashmir':'Jammu & Kashmir','j and k':'Jammu & Kashmir','orissa':'Odisha','bengal':'West Bengal','pondicherry':'Puducherry','andaman':'Andaman & Nicobar Islands','andaman and nicobar':'Andaman & Nicobar Islands','himachal':'Himachal Pradesh','dadra and nagar haveli':'Dadra & Nagar Haveli and Daman & Diu','daman and diu':'Dadra & Nagar Haveli and Daman & Diu','uttaranchal':'Uttarakhand','nct':'Delhi','national capital':'Delhi','tamilnadu':'Tamil Nadu'};
+const CASEALIAS=[['UP','Uttar Pradesh'],['TN','Tamil Nadu'],['WB','West Bengal'],['AP','Andhra Pradesh'],['HP','Himachal Pradesh'],['JK','Jammu & Kashmir'],['J&K','Jammu & Kashmir']];
+const DALIAS={'gurugram':'gurgaon','prayagraj':'allahabad','ayodhya':'faizabad','ahmedabad':'ahmadabad','bengaluru':'bangalore','kutch':'kachchh','bombay':'mumbai','calcutta':'kolkata','vizag':'visakhapatnam'};
+const stateKeys=[];S.forEach(s=>stateKeys.push([norm(s.name).trim(),s]));Object.entries(SALIAS).forEach(([k,v])=>byName[v]&&stateKeys.push([k,byName[v]]));
+stateKeys.sort((a,b)=>b[0].length-a[0].length);
+const stateNorms=new Set(S.map(s=>norm(s.name).trim()));
+const dist=[];S.forEach(s=>s.districts.forEach(d=>{const full=norm(d[0]).trim(),short=norm(d[0].split('(')[0]).trim();
+  [full,short].filter((k,i,a)=>k.length>=3&&a.indexOf(k)===i&&!stateNorms.has(k)).forEach(k=>dist.push({key:k,s,d}))}));
+Object.entries(DALIAS).forEach(([a,b])=>dist.filter(x=>x.key===b).forEach(x=>dist.push({key:a,s:x.s,d:x.d})));
+dist.sort((a,b)=>b.key.length-a.key.length);
+function entities(q){
+  let t=norm(q);const out={dists:[],states:[],regions:[]},hasDelhi=/ delhi /.test(t);
+  const seenK=new Set();
+  dist.forEach(x=>{if(GENERIC.includes(x.key)&&!hasDelhi)return;
+    const k=' '+x.key+' ';if(t.includes(k)){out.dists.push(x);seenK.add(x.key)}});
+  // blank matched district keys (longest first already) to avoid double hits
+  [...seenK].sort((a,b)=>b.length-a.length).forEach(k=>{t=t.split(' '+k+' ').join('  ')});
+  CASEALIAS.forEach(([a,n])=>{if(new RegExp('(^|[^A-Za-z])'+a.replace('&','&')+'($|[^A-Za-z])').test(q)&&byName[n]&&!out.states.includes(byName[n]))out.states.push(byName[n])});
+  if(/(^|[^A-Za-z])MP($|[^A-Za-z])/.test(q)&&!/\b(each|every|per|an|the|one|my|your|our|any|a)\s+mp\b|\bmps\b/i.test(q)&&!out.states.includes(byName['Madhya Pradesh']))out.states.push(byName['Madhya Pradesh']);
+  stateKeys.forEach(([k,s])=>{if(t.includes(' '+k+' ')){if(!out.states.includes(s))out.states.push(s);t=t.split(' '+k+' ').join('  ')}});
+  [['north eastern','North-East'],['northeastern','North-East'],['southern','South'],['southeren','South'],['northern','North'],['eastern','East'],['western','West'],['north east','North-East'],['northeast','North-East'],['north','North'],['south','South'],['east','East'],['west','West'],['central','Central']].forEach(([k,r])=>{if(t.includes(' '+k+' ')){if(!out.regions.includes(r))out.regions.push(r);t=t.split(' '+k+' ').join('  ')}});
+  // keep only districts consistent with named states (if any)
+  if(out.states.length){const f2=out.dists.filter(x=>out.states.includes(x.s));if(f2.length)out.dists=f2;else if(out.dists.length&&out.dists.every(x=>!out.states.includes(x.s))){/* keep */}}
+  const seen=new Set();out.dists=out.dists.filter(x=>{const id=x.s.name+'|'+x.d[0];if(seen.has(id))return false;seen.add(id);return true});
+  // drop districts that are substrings of a longer matched district name
+  out.dists=out.dists.filter(x=>!out.dists.some(y=>y!==x&&y.key.length>x.key.length&&y.key.includes(x.key)));
+  return out;
+}
+const METRIC_LABEL={pop:'population (2011)',seats:'seats after the bill',gain:'seats gained',share:'share of the House after the bill',pps:'people per seat after the bill'};
+function fmtVal(m,u,T1){return m==='pop'?fmtPop(u.pop):m==='seats'?u.prop:m==='gain'?'+'+(u.prop-u.cur):m==='share'?(u.prop/T1*100).toFixed(1)+'%':f(Math.round(u.pop/u.prop))}
+function val(m,u,T1){return m==='pop'?u.pop:m==='seats'?u.prop:m==='gain'?u.prop-u.cur:m==='share'?u.prop/T1:u.pop/u.prop}
+function unitRow(u,T1){return[u.name,u.cur,u.prop,'+'+(u.prop-u.cur),fmtPop(u.pop),f(Math.round(u.pop/u.prop))]}
+const UH=['','Seats now','Seats after','Added','Population','People / seat after'];
+function numberIn(nq){const w={one:1,two:2,three:3,four:4,five:5,six:6,seven:7,eight:8,nine:9,ten:10,fifteen:15,twenty:20};const m=nq.match(/ (\d+) /);if(m)return +m[1];for(const k in w)if(nq.includes(' '+k+' '))return w[k];return null}
+function unitAnswer(u,m){
+  const T0=sum(S,'cur'),T1=sum(S,'prop'),TP=sum(S,'pop'),g=u.prop-u.cur,kind=u.isRegion?u.name+' region':u.name;
+  const lines={pop:kind+' had '+fmtPop(u.pop)+' people in 2011 ('+(u.pop/TP*100).toFixed(1)+'% of India).',
+   seats:kind+' has '+u.cur+' seat'+(u.cur===1?'':'s')+' today and would have '+u.prop+' after the bill.',
+   gain:kind+(g?' would gain '+g+' seat'+(g===1?'':'s')+' ('+(u.cur?'+'+Math.round(g/u.cur*100)+'%':'')+').':' would gain no seats.'),
+   share:kind+' holds '+(u.cur/T0*100).toFixed(1)+'% of the House today and would hold '+(u.prop/T1*100).toFixed(1)+'% after.',
+   pps:'In '+kind+', each MP represents about '+f(Math.round(u.pop/u.cur))+' people today and about '+f(Math.round(u.pop/u.prop))+' after the bill.'};
+  const head=lines[m]||(kind+': '+u.cur+' seats today → '+u.prop+' after ('+(g?'+':'')+g+'), with '+fmtPop(u.pop)+' people.');
+  const rows=[['Population (2011)',f(u.pop)+' · '+(u.pop/TP*100).toFixed(1)+'% of India'],['Seats today / after',u.cur+' → '+u.prop+' ('+(g?'+':'')+g+')'],['Share of House',(u.cur/T0*100).toFixed(1)+'% → '+(u.prop/T1*100).toFixed(1)+'%'],['People per seat',f(Math.round(u.pop/u.cur))+' → '+f(Math.round(u.pop/u.prop))]];
+  if(u.isRegion)rows.push(['States / UTs',u.n]);else rows.push(['Region',REGION[u.name]+' · '+u.districts.length+' districts']);
+  return{head,headers:['',''],rows};
+}
+function answer(q){
+  const nq=norm(q),lq=q.toLowerCase(),E=entities(q),T0=sum(S,'cur'),T1=sum(S,'prop'),TP=sum(S,'pop');
+  const asc=/\b(fewest|least|lowest|smallest|minimum|bottom|less)\b/.test(lq);
+  let m=/per seat|per mp|each mp|each member|represent|per constituency/.test(lq)?'pps':/\b(gain|gains|gained|add|added|adds|increase|increases|extra|new seats|more seats|rise|jump|change)\b/.test(lq)?'gain':/share|percent|proportion|%/.test(lq)?'share':/popul|people|inhabit|resident|citizen/.test(lq)?'pop':/seat|\bmps\b|lok sabha|house|constituenc|parliament/.test(lq)?'seats':null;
+  const rank=/\b(top|most|highest|largest|biggest|fewest|least|lowest|smallest|rank|ranking|best|maximum|bottom|which|list|every|all)\b/.test(lq);
+  const N=numberIn(nq),wantsD=/district/.test(lq),wantsR=/\bregions?\b|zone/.test(lq);
+  if(/how many districts/.test(lq)&&E.states.length)return{blocks:E.states.map(s=>({head:s.name+' has '+s.districts.length+' districts in the 2011 Census list.'}))};
+  const hasEnt=E.dists.length||E.states.length||E.regions.length;
+  if(!m&&hasEnt&&/\b(after|post|before|delimitation|exercise|bill|new|now|today|current|present|future|will|would)\b/.test(lq)&&!/district/.test(lq))m='seats';
+  if(/\b(un)?fair\w*|\b(under|over)\s?represent\w*|\brepresented\b|discriminat\w*|\bbias\w*|disadvantag\w*|injustice|equitabl\w*|penali[sz]\w*|\blos(e|es|ing|s)\b/.test(lq)){
+    const AV=TP/T1,us=E.states.concat(E.regions.map(r=>regAgg().find(x=>x.name===r))),list=us.length?us:regAgg();
+    const w=u=>AV/(u.pop/u.prop),pc=(a,b)=>(a/b*100).toFixed(1)+'%';
+    const row=u=>{const g=u.prop/T1*100-u.pop/TP*100;return[u.name,pc(u.pop,TP),pc(u.cur,T0),pc(u.prop,T1),(g>=0?'+':'')+g.toFixed(1)+' pts',w(u).toFixed(2)+'×']};
+    const lab=x=>x>1.05?'over-represented':x<0.95?'under-represented':'roughly in proportion';
+    let head;
+    if(us.length===1){const u=us[0];head=u.name+' has '+pc(u.pop,TP)+" of India's 2011 population and "+pc(u.cur,T0)+' of Lok Sabha seats today ('+pc(u.prop,T1)+' after the bill). Each resident\'s weight in the House is '+w(u).toFixed(2)+'× the national average, so on a population-only yardstick it is '+lab(w(u))+'.'}
+    else{const o=list.slice().sort((a,b)=>w(b)-w(a));head='On a population-only yardstick, '+o[0].name+' is the most over-represented ('+w(o[0]).toFixed(2)+'×) and '+o[o.length-1].name+' the most under-represented ('+w(o[o.length-1]).toFixed(2)+'×) of those shown.'}
+    return{blocks:[{head,headers:['','Population share','Seats now','Seats after','Seat share − pop share','Weight per person'],rows:list.map(row),tip:'Reading this: 1.00× means seats match population. This uses 2011 population only and cannot say whether that is the right yardstick. Some argue seats should follow population; others argue states that slowed their population growth should not lose weight. That is a judgement for policy debate, not something the data settles. Under the reported proposal every state grows by about the same 50%, so these gaps barely change.'}]};
+  }
+  if(/how many states/.test(lq)&&!hasEnt)return{blocks:[{head:'The data covers '+S.length+' states and Union Territories (Telangana and Ladakh counted separately).'}]};
+  // district answers
+  if(E.dists.length&&!(rank&&/\b(top|largest|biggest|smallest|which)\b/.test(lq))){
+    return{blocks:E.dists.slice(0,4).map(x=>{const s=x.s,d=x.d,sh=d[1]/s.pop,order=s.districts.slice().sort((a,b)=>b[1]-a[1]),rk=order.findIndex(y=>y===d)+1;
+      const head={pop:d[0]+' ('+s.name+') had '+f(d[1])+' people in 2011, '+(sh*100).toFixed(1)+'% of the state.',
+       seats:s.name+' has '+s.cur+' seats today and would have '+s.prop+'. Estimated for '+d[0]+': '+(sh*s.cur).toFixed(2)+' → '+(sh*s.prop).toFixed(2)+'.',
+       gain:s.name+' would gain '+(s.prop-s.cur)+' seats; '+d[0]+"'s estimated share of that is about "+(sh*(s.prop-s.cur)).toFixed(2)+'.',
+       share:d[0]+' is '+(sh*100).toFixed(1)+'% of '+s.name+"'s population; "+s.name+' holds '+(s.cur/T0*100).toFixed(1)+'% of the House.',
+       pps:'About '+f(Math.round(s.pop/s.prop))+' people per seat in '+s.name+' after the bill (district estimate not separate).'}[m]||(d[0]+', '+s.name+': '+f(d[1])+' people; state seats '+s.cur+' → '+s.prop+'.');
+      return{head,headers:['',''],rows:[['District population (2011)',f(d[1])],['Rank in '+s.name,rk+' of '+s.districts.length],['State population',f(s.pop)],['State seats today → after',s.cur+' → '+s.prop],['Estimated district seats',(sh*s.cur).toFixed(2)+' → '+(sh*s.prop).toFixed(2)]]}})};
+  }
+  const units=E.states.concat(E.regions.map(r=>regAgg().find(x=>x.name===r)));
+  // comparison
+  if(units.length>=2&&(/\b(compare|versus|vs|difference|against|between|and)\b/.test(lq)||units.length===2)&&!rank)
+    return{blocks:[{head:'Comparison: '+units.map(u=>u.name).join(' vs ')+(m?' · focus on '+METRIC_LABEL[m]:''),headers:UH,rows:units.map(u=>unitRow(u,T1))}]};
+  // rankings
+  if(rank||(!units.length&&!E.dists.length&&(wantsR||/state|region|district/.test(lq)))){
+    if(wantsD||(E.dists.length&&/district/.test(lq))){
+      let pool=[];const sts=E.states.length?E.states:(E.regions.length?S.filter(s=>E.regions.includes(REGION[s.name])):S);
+      sts.forEach(s=>s.districts.forEach(d=>pool.push({s,d})));
+      pool.sort((a,b)=>asc?a.d[1]-b.d[1]:b.d[1]-a.d[1]);const n=N||(/\bwhich\b/.test(lq)?1:5),top=pool.slice(0,Math.max(n,/\bwhich\b/.test(lq)?3:n));
+      const scope=E.states.length?E.states.map(s=>s.name).join(', '):E.regions.length?E.regions.join(', ')+' India':'India';
+      return{blocks:[{head:(asc?'Smallest':'Largest')+' district in '+scope+': '+top[0].d[0]+' ('+top[0].s.name+'), '+f(top[0].d[1])+' people.',headers:['#','District','State','Population','% of state'],rows:top.map((x,i)=>[i+1,x.d[0],x.s.name,f(x.d[1]),(x.d[1]/x.s.pop*100).toFixed(1)+'%'])}]};
+    }
+    const mm=m||'gain';let pool=wantsR&&!E.regions.length?regAgg():S.slice();
+    if(E.regions.length&&!wantsR)pool=pool.filter(s=>E.regions.includes(REGION[s.name]));
+    const kind=pool[0]&&pool[0].isRegion?'region':'state';
+    pool=pool.slice().sort((a,b)=>asc?val(mm,a,T1)-val(mm,b,T1):val(mm,b,T1)-val(mm,a,T1));
+    const n=N||(/\bwhich\b/.test(lq)?1:5),top=pool.slice(0,Math.max(n,/\bwhich\b/.test(lq)?5:n));
+    return{blocks:[{head:(asc?'Lowest':'Highest')+' '+kind+' for '+METRIC_LABEL[mm]+': '+top[0].name+' ('+fmtVal(mm,top[0],T1)+').',headers:['#'].concat(UH),rows:top.map((u,i)=>[i+1].concat(unitRow(u,T1)))}]};
+  }
+  if(units.length===1)return{blocks:[unitAnswer(units[0],m)]};
+  if(units.length>1)return{blocks:units.map(u=>unitAnswer(u,m))};
+  if(/total|overall|india|house|whole|country|entire|all/.test(lq))return{blocks:[{head:'India: '+T0+' Lok Sabha seats today → '+T1+' after the bill (+'+(T1-T0)+'), for '+fmtPop(TP)+' people (2011).',headers:UH,rows:regAgg().map(r=>unitRow(r,T1))}]};
+  return{blocks:[{head:"I couldn't match that to the data.",headers:null,rows:null,tip:'Name a state, district or region and what you want, for example: "seats gained by Kerala", "population of Pune", "top 5 states by people per seat", "compare North and South".'}]};
+}
+const PRE=['How many seats will Maharashtra have after the bill?','Population of Pune district','Top 5 states by seats gained','Compare Tamil Nadu and Uttar Pradesh','Which region gains the most seats?','South India seats before and after','Which state has the fewest people per seat?','Largest district in Bihar','What share of the House will Kerala have?','Total population of North India','How many people does each MP represent in West Bengal?','Top 3 districts in Rajasthan','Are southern states fairly represented?','Is Uttar Pradesh under-represented?'];
+let mine=JSON.parse(localStorage.getItem('myQs')||'[]'),log=[];
+function esc(t){const d=document.createElement('div');d.textContent=t;return d.innerHTML}
+function renderAns(){$('qout').innerHTML=log.map(a=>'<div class="ans"><div class="q">'+esc(a.q)+'</div>'+a.res.blocks.map(b=>'<div class="h">'+esc(b.head)+'</div>'+(b.tip?'<div class="q">'+esc(b.tip)+'</div>':'')+(b.rows?'<table class="'+(b.headers&&b.headers[0]==='#'?(b.headers[2]==='State'?'rk rkd':'rk'):'')+'">'+(b.headers&&b.headers[0]!==''||b.headers&&b.headers.length>2?'<tr>'+b.headers.map(h=>'<th>'+esc(String(h))+'</th>').join('')+'</tr>':'')+b.rows.map(r=>'<tr>'+r.map(c=>'<td>'+esc(String(c))+'</td>').join('')+'</tr>').join('')+'</table>':'')).join('')+'</div>').join('')}
+function ask(q){q=(q||$('qin').value).trim();if(!q)return;$('qin').value=q;log=log.filter(a=>a.q!==q);log.unshift({q,res:answer(q)});log=log.slice(0,5);renderAns()}
+function chips(){$('qchips').innerHTML=PRE.map((q,i)=>'<button class="chip" data-q="'+i+'">'+esc(q)+'</button>').join('');
+  $('mineh').style.display=mine.length?'block':'none';
+  $('qmine').innerHTML=mine.map((q,i)=>'<button class="chip mine" data-m="'+i+'">'+esc(q)+'<b data-x="'+i+'">×</b></button>').join('');}
+document.addEventListener('click',e=>{const c=e.target.closest('.chip');if(!c)return;
+  if(e.target.dataset.x!=null){mine.splice(+e.target.dataset.x,1);localStorage.setItem('myQs',JSON.stringify(mine));chips();return}
+  ask(c.dataset.q!=null?PRE[+c.dataset.q]:mine[+c.dataset.m])});
+$('qgo').onclick=()=>ask();$('qin').addEventListener('keydown',e=>{if(e.key==='Enter')ask()});
+$('qsave').onclick=()=>{const q=$('qin').value.trim();if(q&&!mine.includes(q)){mine.push(q);localStorage.setItem('myQs',JSON.stringify(mine));chips()}};
+/* ---------- explainer + narration ---------- */
+const GUIDE=[{"id": "intro", "title": "Welcome", "target": "g_top", "text": "Hi, and welcome to Seat Shift. It shows how many Lok Sabha seats your state has today, and how many it could get if the new delimitation bill goes through. Let me show you around.", "audio": ""}, {"id": "strip", "title": "The top strip", "target": "g_hero", "text": "Right at the top, you see the whole house in one glance. First, the seats today. Then, the seats after the bill. And here, the difference.", "audio": ""}, {"id": "pick", "title": "Pick a state and district", "target": "g_pick", "text": "Now, pick a state, and then a district inside it. Watch what happens, everything below changes, just like that.", "audio": ""}, {"id": "cards", "title": "The five fact cards", "target": "g_facts", "text": "These five cards are the heart of it. Card one is the number of people living in your district, from the two thousand eleven census. Card two is the population of the whole state. Card three tells you how many seats the state has today. And card four, how many it would have after the bill. Card five is my favourite. It estimates the seats your district could claim, based on its share of the state's people. But a word of caution. Real constituencies do not follow district lines, so treat this one as a guide, and not an official number.", "audio": ""}, {"id": "house", "title": "The House, seat by seat", "target": "g_hemi", "text": "Now for the fun part, the parliament, seat by seat. Every dot is one member of parliament. On the left, you see the house today. On the right, the house after the bill. The teal strip you see here is your state. And these bright amber dots are the new seats your state would get. The dim amber ones are new seats in other states. You can hover over any dot, to see which state it belongs to. And down here, the percentage tells you your state's share of the house, before and after.", "audio": ""}, {"id": "regions", "title": "North, East, West, South", "target": "g_reg", "text": "Next, let us zoom out to the regions. North, Central, West, East, North East, and South. These two bars show the house today, and after the bill. Each card tells you the seats before and after, the population, and the people behind each seat. And your own region has an outline.", "audio": ""}, {"id": "ask", "title": "Ask the data", "target": "g_ask", "text": "Next up is the ask box. You can tap any example, or type your own question. If you like one, hit save, and it stays as your own shortcut. The trick is simple, say where, a state, a district, or a region. Then say what, like seats, population, or share. You can even ask for the top few, or compare two states.", "audio": ""}, {"id": "fair", "title": "Is a region fairly represented?", "target": "g_ask", "text": "You can even ask, is a region fairly represented? The app lines up each region's share of seats against its share of people. A value of one means the seats match the population exactly. Above one means more seats than people, and below one means fewer. But it cannot tell you what is fair. That is a judgement for the debate. It only gives you the numbers.", "audio": ""}, {"id": "charts", "title": "Gainers and people per seat", "target": "g_gain", "text": "Down here, you will find two charts. On the left, the states that gain the most seats. On the right, how many people each member represents, today, and after the bill. Notice that when seats go up, each member represents fewer people.", "audio": ""}, {"id": "edit", "title": "Edit the numbers", "target": "g_edit", "text": "Finally, the numbers are yours to edit. Scroll to the bottom, and you will find the proposed seats for every state. These figures are reported, and not confirmed. So if the final bill is different, just change a number here, and every chart updates. The population is from the two thousand eleven census.", "audio": ""}];
+const au=new Audio();let gi=-1,chain=false;
+const clearSpot=()=>{document.querySelectorAll('.spot').forEach(e=>e.classList.remove('spot'));document.querySelectorAll('.gi.on').forEach(e=>e.classList.remove('on'))};
+function stopG(){au.pause();clearSpot();chain=false;$('gall').textContent='▶ Play full tour';$('gnow').textContent=''}
+function playG(i){const g=GUIDE[i];if(!g||!g.audio){stopG();return}gi=i;clearSpot();
+  const t=$(g.target);if(t){t.classList.add('spot');t.scrollIntoView({behavior:'smooth',block:'center'})}
+  $('gi'+i).classList.add('on');$('gnow').textContent=g.title+': '+g.text;au.src=g.audio;au.play().catch(()=>stopG())}
+au.onended=()=>{if(chain&&gi+1<GUIDE.length)playG(gi+1);else stopG()};
+$('gall').onclick=()=>{if(chain){stopG();return}chain=true;$('gall').textContent='■ Stop';playG(0)};
+document.addEventListener('click',e=>{const b=e.target.closest('.gp');if(b){chain=false;$('gall').textContent='▶ Play full tour';playG(+b.dataset.g)}});
+$('gl').innerHTML=GUIDE.map((g,i)=>'<div class="gi" id="gi'+i+'"><button class="gp" data-g="'+i+'"'+(g.audio?'':' style="display:none"')+'>▶</button><div><b>'+esc(g.title)+'</b><div class="gt">'+esc(g.text)+'</div></div></div>').join('');
+if(!GUIDE.some(g=>g.audio)){$('gall').style.display='none';$('gnote').style.display='none';$('gcap').textContent='A short guide to what each part of the app shows. Open the list below.';$('g_guide').querySelector('.gdet').open=true}
+chips();
+st.onchange=fillD;di.onchange=show;fillD();table();
+</script></body></html>
